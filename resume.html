@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thomas Amon — Resume</title>
+<style>
+@page{size:letter;margin:0.55in}
+:root{--ink:#1f2b1e;--muted:#5a6158;--rule:#ccd8c8;--acc:#1f7a3d}
+*{box-sizing:border-box;margin:0}
+body{background:#fff;color:var(--ink);font-family:Calibri,'Segoe UI',sans-serif;font-size:10.2pt;line-height:1.32;max-width:7.4in;margin:0 auto;padding:0.55in 0.6in}
+h1{font-size:19pt;letter-spacing:-0.02em;line-height:1.1}
+.tagline{color:#c0392b;font-weight:600;font-size:10.5pt;margin-top:1pt}
+.contact{color:var(--muted);font-size:8.6pt;margin-top:2pt}
+.contact a{color:var(--muted);text-decoration:none}
+h2{font-size:8.6pt;text-transform:uppercase;letter-spacing:0.09em;color:var(--acc);border-bottom:1px solid var(--rule);padding-bottom:1.5pt;margin:9pt 0 3.5pt}
+ul{padding-left:11pt;margin:1pt 0}
+li{margin-bottom:1.8pt}
+li::marker{color:#c0392b}
+p.sum{margin-top:1pt}
+.job{margin-top:5pt}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:8pt}
+.row b{font-size:10.4pt}
+.loc{color:var(--muted);font-size:8.6pt;white-space:nowrap}
+.meta{color:var(--muted);font-size:8.6pt;margin-bottom:2pt}
+.skills p{margin-bottom:1.5pt}
+.print-btn{position:fixed;top:1rem;right:1rem;background:var(--acc);color:#fff;border:none;border-radius:6px;padding:.5rem .9rem;font:inherit;font-weight:600;font-size:.9rem;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.15)}
+.print-btn:hover{background:var(--hot)}
+@media print{.print-btn{display:none}}
+@media print{body{padding:0;max-width:none}}
+</style>
+</head>
+<body>
+<button class="print-btn" onclick="window.print()">Print / Save as PDF</button>
+<h1>Thomas Amon</h1>
+<div class="tagline">Software Engineer · Platform &amp; AI Tooling</div>
+<div class="contact">Santa Barbara, CA · <a href="mailto:me@tompamon.com">me@tompamon.com</a> · <a href="https://github.com/tompozompo">github.com/tompozompo</a> · <a href="#">linkedin.com/in/thomasamon</a></div>
+
+<h2>Summary</h2>
+<p class="sum">Platform engineer. Six years on a major tech company's experimentation and event-analytics platform team, working from SDKs in four languages down to the infrastructure beneath them. Worked on the team's AI tooling, wiring internal platforms into LLM agents. Before that, sole backend engineer of a fintech startup.</p>
+
+<h2>Education</h2>
+<p><b>M.S., Computer &amp; Information Sciences</b> · University of Pennsylvania · GPA 3.94<br>
+<b>B.S., Computer Science</b> · Drexel University · GPA 3.98 · UPE Honor Society</p>
+
+<h2>Skills</h2>
+<div class="skills">
+<p><b>Languages:</b> Python, Kotlin, Java, Rust, C#, SQL</p>
+<p><b>Infrastructure:</b> Kubernetes, Terraform, Jenkins (CI/CD), Linux, Git, Docker</p>
+<p><b>Data &amp; Tools:</b> Splunk, AWS (Athena, Redshift)</p>
+<p><b>Focus:</b> A/B experimentation, event analytics, LLM skill design, agent tool integration</p>
+</div>
+
+<h2>Experience</h2>
+<div class="job">
+<div class="row"><b>Software Engineer (IC3) · Analytics Infrastructure</b><span class="loc">Remote · Nov 2020 – Nov 2026</span></div>
+<div class="meta">Promoted to the senior-equivalent level in 2023. Left in a department-wide restructure.</div>
+<ul>
+<li>Worked on the experimentation SDKs (Python, Java, Kotlin) used for A/B test assignment and logging across the company's services.</li>
+<li>Designed and shipped a shared Kotlin allocation library with Java and Python SDK wrappers, then helped migrate services onto it. Added geo-based allocation.</li>
+<li>Helped maintain distributed context libraries carrying experiment and session state across services, and worked on the assignment error-logging system from spec through rollout.</li>
+<li>Contributed to the redesign of experiment parameter lookup, the hottest read path in the system and the team's largest performance project.</li>
+<li>Contributed to a company-wide event platform: Python tracker package, taxonomy API, tracking-plan enforcement, and event validation across web, iOS, and Android.</li>
+<li>Worked on the team's AI tooling: an LLM skill that drafts and reviews event tracking plans, grounded in the team's live docs with naming conventions enforced inline. Exposed catalog search and schema validation to LLM agents company-wide; built self-serve dashboards replacing a third-party analytics product.</li>
+</ul>
+</div>
+
+<div class="job">
+<div class="row"><b>Software Engineer · Meritas Technology</b><span class="loc">Toronto · Apr 2019 – Nov 2020</span></div>
+<div class="meta">Early-stage fintech startup; gamified equity-market simulation.</div>
+<ul>
+<li>Sole backend engineer alongside the CTO. Designed and built the platform's entire REST API in C#, and set every backend contract with the frontend.</li>
+</ul>
+</div>
+
+<h2>Early Experience</h2>
+<div class="job">
+<div class="row"><b>Software Developer Co-op · AGI</b><span class="loc">Exton, PA · 2015 – 2016</span></div>
+<ul><li>Maintained the backend product layer that other products were built on.</li></ul>
+</div>
+<div class="job">
+<div class="row"><b>Software Engineer Co-op · Bentley Systems</b><span class="loc">Exton, PA · 2014 – 2015</span></div>
+<ul><li>Built a WPF control providing IntelliSense-like functionality inside a rich text editor.</li></ul>
+</div>
+<div class="job">
+<div class="row"><b>QA Co-op · Susquehanna International Group</b><span class="loc">Philadelphia, PA · 2013 – 2014</span></div>
+<ul><li>Built an automated test suite.</li></ul>
+</div>
+</body>
+</html>
