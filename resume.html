@@ -8,7 +8,7 @@
 @page{size:letter;margin:0.55in}
 :root{--ink:#1f2b1e;--muted:#5a6158;--rule:#ccd8c8;--acc:#1f7a3d}
 *{box-sizing:border-box;margin:0}
-body{background:#fff;color:var(--ink);font-family:Calibri,'Segoe UI',sans-serif;font-size:10.2pt;line-height:1.34;max-width:7.4in;margin:0 auto;padding:0.55in 0.6in}
+body{background:#fff;color:var(--ink);font-family:Calibri,Carlito,'Segoe UI',sans-serif;font-size:10.2pt;line-height:1.34;max-width:7.4in;margin:0 auto;padding:0.55in 0.6in}
 header{text-align:center;margin-bottom:4pt}
 h1{font-size:19pt;letter-spacing:-0.02em;line-height:1.1}
 .contact{color:var(--muted);font-size:8.6pt;margin-top:2pt}
@@ -18,11 +18,10 @@ ul{padding-left:11pt;margin:1pt 0}
 li{margin-bottom:1.8pt}
 li::marker{color:#c0392b}
 .job{margin-top:5pt}
-.co{display:flex;justify-content:space-between;align-items:baseline;gap:8pt}
-.co b{font-size:10.6pt}
-.date{color:var(--muted);font-size:8.6pt;white-space:nowrap}
-.role{font-weight:600;margin-top:1pt}
-.meta{color:var(--muted);font-size:8.6pt;margin-top:0.5pt}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:8pt}
+.row b{font-size:10.4pt}
+.loc{color:var(--muted);font-size:8.6pt;white-space:nowrap}
+.meta{color:var(--muted);font-size:8.6pt;margin-bottom:2pt}
 .skills p{margin-bottom:1.5pt}
 .print-btn{position:fixed;top:1rem;right:1rem;background:var(--acc);color:#fff;border:none;border-radius:6px;padding:.5rem .9rem;font:inherit;font-weight:600;font-size:.9rem;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.15)}
 .print-btn:hover{background:var(--hot)}
@@ -39,39 +38,34 @@ li::marker{color:#c0392b}
 
 <h2>Work Experience</h2>
 <div class="job">
-<div class="co"><b>Analytics Infrastructure</b><span class="date">Nov 2020 – Nov 2026</span></div>
-<div class="role">Software Engineer (IC3) · Remote</div>
-<div class="meta">Promoted to the senior-equivalent level in 2023. Left in a department-wide restructure.</div>
+<div class="row"><b>Software Engineer (IC3) · Yelp</b><span class="loc">Remote · Nov 2020 – Nov 2026</span></div>
+<div class="meta">Analytics Infrastructure. Promoted to the senior-equivalent level in 2023. Left in a department-wide restructure.</div>
 <ul>
-<li>Built experimentation SDKs (Python, Java, Kotlin) for A/B test assignment and logging, and designed a shared Kotlin allocation library that services across the company <b>migrated onto as the standard system</b>.</li>
-<li>Contributed to the company-wide event platform and the team's AI tooling: an LLM skill drafting and reviewing tracking plans <b>grounded in live internal docs</b>, plus catalog search and schema validation exposed to LLM agents company-wide.</li>
+<li>Built experimentation SDKs (Python, Java, Kotlin) for A/B test assignment and logging, and designed a shared Kotlin allocation library that became the company's standard allocation system.</li>
+<li>Maintained the distributed context libraries carrying experiment and session state across service boundaries, and built the assignment error-logging system from spec through rollout.</li>
+<li>Contributed to the company-wide event platform and the team's AI tooling: an LLM skill that drafts and reviews tracking plans, with catalog search and schema validation exposed to LLM agents.</li>
 </ul>
 </div>
 
 <div class="job">
-<div class="co"><b>Meritas Technology</b><span class="date">Apr 2019 – Nov 2020</span></div>
-<div class="role">Software Engineer · Toronto</div>
+<div class="row"><b>Software Engineer · Meritas Technology</b><span class="loc">Toronto · Apr 2019 – Nov 2020</span></div>
 <div class="meta">Early-stage fintech startup; gamified equity-market simulation.</div>
 <ul>
-<li>Designed and built the platform's <b>entire REST API</b> in C# as sole backend engineer alongside the CTO.</li>
-<li>Set <b>every backend contract</b> consumed by the frontend, defining the product's data model end to end.</li>
+<li>Designed and built the platform's entire REST API in C# as sole backend engineer alongside the CTO, setting every backend contract with the frontend.</li>
 </ul>
 </div>
 
 <div class="job">
-<div class="co"><b>AGI</b><span class="date">2015 – 2016</span></div>
-<div class="role">Software Developer Co-op · Exton, PA</div>
-<ul><li>Maintained the backend product layer <b>other products were built on</b>.</li></ul>
+<div class="row"><b>Software Developer Co-op · AGI</b><span class="loc">Exton, PA · 2015 – 2016</span></div>
+<ul><li>Maintained the backend product layer that other products were built on.</li></ul>
 </div>
 <div class="job">
-<div class="co"><b>Bentley Systems</b><span class="date">2014 – 2015</span></div>
-<div class="role">Software Engineer Co-op · Exton, PA</div>
-<ul><li>Built a WPF control providing <b>IntelliSense-like functionality</b> inside a rich text editor.</li></ul>
+<div class="row"><b>Software Engineer Co-op · Bentley Systems</b><span class="loc">Exton, PA · 2014 – 2015</span></div>
+<ul><li>Built a WPF control providing IntelliSense-like functionality inside a rich text editor.</li></ul>
 </div>
 <div class="job">
-<div class="co"><b>Susquehanna International Group</b><span class="date">2013 – 2014</span></div>
-<div class="role">QA Co-op · Philadelphia, PA</div>
-<ul><li>Built an <b>automated test suite</b> from scratch.</li></ul>
+<div class="row"><b>QA Co-op · Susquehanna International Group</b><span class="loc">Philadelphia, PA · 2013 – 2014</span></div>
+<ul><li>Built an automated test suite.</li></ul>
 </div>
 
 <h2>Technical Skills</h2>
