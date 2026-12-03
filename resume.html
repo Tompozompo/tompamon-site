@@ -6,17 +6,18 @@
 <title>Thomas Amon — Resume</title>
 <style>
 @page{size:letter;margin:0.55in}
-:root{--ink:#1f2b1e;--muted:#5a6158;--rule:#ccd8c8;--acc:#1f7a3d}
+:root{--ink:#1f2b1e;--muted:#5a6158;--rule:#ccd8c8;--acc:#1f7a3d;--hot:#c0392b}
 *{box-sizing:border-box;margin:0}
-body{background:#fff;color:var(--ink);font-family:Calibri,Carlito,'Segoe UI',sans-serif;font-size:10.2pt;line-height:1.34;max-width:7.4in;margin:0 auto;padding:0.55in 0.6in}
+body{background:#fff;color:var(--ink);font-family:Calibri,Carlito,'Segoe UI',sans-serif;font-size:10.2pt;line-height:1.34;max-width:8.5in;margin:0 auto;padding:0.55in}
 header{text-align:center;margin-bottom:4pt}
 h1{font-size:19pt;letter-spacing:-0.02em;line-height:1.1}
 .contact{color:var(--muted);font-size:8.6pt;margin-top:2pt}
 .contact a{color:var(--muted);text-decoration:none}
+p.sum{text-align:center;color:var(--ink);font-size:10.2pt;margin-top:4pt}
 h2{font-size:8.6pt;text-transform:uppercase;letter-spacing:0.09em;color:var(--acc);border-bottom:1px solid var(--rule);padding-bottom:1.5pt;margin:9pt 0 3.5pt}
 ul{padding-left:11pt;margin:1pt 0}
 li{margin-bottom:1.8pt}
-li::marker{color:#c0392b}
+li::marker{color:var(--hot)}
 .job{margin-top:5pt}
 .row{display:flex;justify-content:space-between;align-items:baseline;gap:8pt}
 .row b{font-size:10.4pt}
@@ -25,26 +26,28 @@ li::marker{color:#c0392b}
 .skills p{margin-bottom:1.5pt}
 .print-btn{position:fixed;top:1rem;right:1rem;background:var(--acc);color:#fff;border:none;border-radius:6px;padding:.5rem .9rem;font:inherit;font-weight:600;font-size:.9rem;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.15)}
 .print-btn:hover{background:var(--hot)}
-@media print{.print-btn{display:none}}
-@media print{body{padding:0;max-width:none}}
+@media print{.print-btn{display:none}body{padding:0;max-width:none}}
 </style>
 </head>
 <body>
 <button class="print-btn" onclick="window.print()">Print / Save as PDF</button>
 <header>
 <h1>Thomas Amon</h1>
-<div class="contact">Santa Barbara, CA | <a href="mailto:me@tompamon.com">me@tompamon.com</a> | <a href="https://github.com/tompozompo">github.com/tompozompo</a> | <a href="#">linkedin.com/in/thomasamon</a></div>
+<div class="contact">Santa Barbara, CA | <a href="mailto:me@tompamon.com">me@tompamon.com</a> | <a href="https://github.com/tompozompo">github.com/tompozompo</a> | <a href="https://www.linkedin.com/in/thomasamon/">linkedin.com/in/thomasamon</a></div>
+<p class="sum">Platform engineer (MS CS, Penn). Experimentation and event-analytics platforms at Yelp; now building LLM agent tooling.</p>
 </header>
 
 <h2>Work Experience</h2>
 <div class="job">
 <div class="row"><b>Software Engineer (IC3) · Yelp</b><span class="loc">Remote · Nov 2020 – Nov 2026</span></div>
-<div class="meta">Analytics Infrastructure. Promoted to the senior-equivalent level in 2023. Left in a department-wide restructure.</div>
+<div class="meta">Analytics Infrastructure. Promoted to the senior-equivalent level in 2023.</div>
 <ul>
-<li>Built experimentation SDKs (Python, Java, Kotlin) for A/B test assignment and logging, and designed a shared Kotlin allocation library adopted company-wide as the standard.</li>
-<li>Maintained the distributed context libraries carrying experiment and session state across service boundaries, and built the assignment error-logging system from spec through rollout.</li>
-<li>Contributed to the company-wide event platform and team AI tooling: an LLM skill that drafts and reviews tracking plans, exposing catalog search and schema validation to agents.</li>
-<li>Optimized experiment parameter lookup, the system's hottest read path, with six years of on-call across two production platforms.</li>
+<li>Built experimentation SDKs (Python, Java, Kotlin) for A/B test assignment and logging; led the new Kotlin allocation backend that replaced the legacy Rust one as the company-wide standard.</li>
+<li>Maintained the distributed context libraries carrying experiment and session state across services; owned new features, notably per-user experiment overrides for dogfooding.</li>
+<li>Contributed to the company-wide event platform and AI tooling: LLM skills drafting and reviewing tracking plans, MCP integrations for agent tooling, and RAG-backed internal knowledge bases.</li>
+<li>Optimized experiment parameter lookup, the system's hottest read path; added geo-based allocation with background config reload; six years of on-call across two production platforms.</li>
+<li>Built self-serve dashboards that replaced a third-party analytics product for the team's stakeholders.</li>
+<li>Closed unauthenticated internal endpoints, enforced data retention on experiment logs, and led the team's packaging migrations.</li>
 </ul>
 </div>
 
@@ -62,19 +65,23 @@ li::marker{color:#c0392b}
 </div>
 <div class="job">
 <div class="row"><b>Software Engineer Co-op · Bentley Systems</b><span class="loc">Exton, PA · 2014 – 2015</span></div>
-<ul><li>Built a WPF control providing IntelliSense-like functionality inside a rich text editor used across Bentley's desktop products.</li></ul>
+<ul><li>Built a WPF IntelliSense-like control for a rich text editor used across Bentley's products.</li></ul>
 </div>
 <div class="job">
 <div class="row"><b>QA Co-op · Susquehanna International Group</b><span class="loc">Philadelphia, PA · 2013 – 2014</span></div>
-<ul><li>Automated tests in Python wrapping the firm's C tools for remote desktop diagnostics software monitoring trading-floor servers.</li></ul>
+<ul><li>Automated tests in Python wrapping the firm's C tools for remote desktop diagnostics software.</li></ul>
 </div>
+
+<h2>Projects</h2>
+<p><b>AI Agent Orchestration</b> — designing a project-manager agent loop that delegates work to LLM subagents over local tooling (Ollama, MCP, Goose); experiments in LLM evaluation and GitHub bot automation.</p>
+<p><b>Personal Platform (this site)</b> — static site deployed to Cloudflare Pages with custom domain, DNS, and deploys managed end to end via API tooling; local LLM setup (Ollama) powering agent workflows.</p>
 
 <h2>Technical Skills</h2>
 <div class="skills">
 <p><b>Languages:</b> Python, Kotlin, Java, Rust, C#, C/C++, SQL, Bash</p>
 <p><b>Infrastructure:</b> Kubernetes, Terraform, Jenkins (CI/CD), Linux, Git, Docker</p>
-<p><b>Data &amp; Tools:</b> Splunk, AWS (Athena, Redshift), Streamlit</p>
-<p><b>Focus:</b> A/B experimentation, event analytics, LLM skill design, agent tool integration</p>
+<p><b>Data &amp; Tools:</b> Splunk, AWS (Athena, Redshift), Kafka, PostgreSQL, Streamlit</p>
+<p><b>Focus:</b> A/B experimentation, event analytics, LLM skill design, agent tool integration, test automation (pytest, JUnit)</p>
 </div>
 
 <h2>Education</h2>
