@@ -33,7 +33,7 @@ li::marker{color:var(--hot)}
 @media print{.print-btn{display:none}body{padding:0;max-width:none}}
 @media print{.dev-toggle,.dev-panel,.page-guides{display:none!important}}
 
-.dev-toggle{position:fixed;bottom:1rem;right:1rem;z-index:60;background:var(--acc);color:#fff;border:none;border-radius:50%;width:2.2rem;height:2.2rem;font-size:1.1rem;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.2)}
+.dev-toggle{position:fixed;bottom:1rem;right:1rem;z-index:60;background:var(--acc);color:#fff;border:none;border-radius:50%;width:2.2rem;height:2.2rem;font-size:1.1rem;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.2)}
 .dev-panel{position:fixed;bottom:1rem;right:1rem;z-index:61;background:#fff;border:1px solid var(--rule);border-radius:8px;padding:.8rem;width:230px;box-shadow:0 4px 16px rgba(0,0,0,.18);font-size:.82rem;display:none}
 .dev-panel.open{display:block}
 .dev-panel label{display:block;margin-bottom:.45rem}
@@ -51,7 +51,7 @@ li::marker{color:var(--hot)}
 <header>
 <h1>Thomas Amon</h1>
 <div class="contact">Santa Barbara, CA | <a href="mailto:me@tompamon.com">me@tompamon.com</a> | <a href="https://github.com/tompozompo">github.com/tompozompo</a> | <a href="https://www.linkedin.com/in/thomasamon/">linkedin.com/in/thomasamon</a></div>
-<p class="sum">Platform engineer who wires internal systems into LLM agents. Six years of experimentation platforms at Yelp.</p>
+<p class="sum">Platform engineer who spent six years at Yelp building the plumbing behind A/B tests, then the plumbing behind LLM agents.</p>
 </header>
 
 <h2>Work Experience</h2>
@@ -93,8 +93,7 @@ li::marker{color:var(--hot)}
 </div>
 
 <h2>Projects</h2>
-<p><b>AI Agent Orchestration</b>: designing a project-manager agent loop that delegates work to LLM subagents over local tooling (Ollama, MCP, Goose); experiments in LLM evaluation and GitHub bot automation.</p>
-<p><b>Personal Platform (this site)</b>: static site deployed to Cloudflare Pages with custom domain, DNS, and deploys managed end to end via API tooling; local LLM setup (Ollama) powering agent workflows.</p>
+<p><b>AI Agent Orchestration</b>: a working PM loop that plans, delegates to LLM subagents over bash and MCP tooling (Ollama), and resumes after crashes by inspecting leftover state; includes GitHub-bot automation, LLM evals, and end-to-end Cloudflare deploys of this site.</p>
 
 <h2>Technical Skills</h2>
 <div class="skills">
@@ -119,7 +118,7 @@ li::marker{color:var(--hot)}
 <option value="Georgia,'Times New Roman',serif">Georgia</option>
 </select></label>
 <label>Size <input type="range" id="sizeSlider" min="9" max="12" step="0.1" value="9.8"></label>
-<label>Leading <input type="range" id="lhSlider" min="1.15" max="1.6" step="0.01" value="1.44"></label>
+<label>Leading <input type="range" id="lhSlider" min="1.15" max="1.6" step="0.01" value="1.49"></label>
 <label><input type="checkbox" id="guidesToggle" checked> Page-break guides</label>
 <div class="dev-stats" id="devStats"></div>
 <textarea class="dev-snippet" id="devSnippet" rows="2" readonly></textarea>
