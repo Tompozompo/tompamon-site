@@ -8,7 +8,7 @@
 @page{size:letter;margin:0.55in}
 :root{--ink:#1f2b1e;--muted:#5a6158;--rule:#ccd8c8;--acc:#1f7a3d;--hot:#c0392b}
 *{box-sizing:border-box;margin:0}
-body{background:#fff;color:var(--ink);font-family:Tahoma,Geneva,sans-serif;font-size:9.8pt;line-height:1.40;max-width:7.45in;margin:0 auto;padding:0.55in}
+body{background:#fff;color:var(--ink);font-family:Tahoma,Geneva,sans-serif;font-size:9.8pt;line-height:1.40;max-width:8.5in;margin:0 auto;padding:0.55in}
 header{text-align:center;margin-bottom:4pt}
 h1{font-size:19pt;letter-spacing:-0.02em;line-height:1.1}
 .contact{color:var(--muted);font-size:8.6pt;margin-top:2pt}
@@ -34,7 +34,7 @@ li::marker{color:var(--hot)}
 @media print{.print-btn{display:none}body{padding:0;max-width:none}}
 @media print{.dev-toggle,.dev-panel,.page-guides{display:none!important}}
 
-.dev-toggle{position:fixed;bottom:1rem;right:1rem;z-index:60;background:var(--acc);color:#fff;border:none;border-radius:50%;width:2.2rem;height:2.2rem;font-size:1.1rem;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.2)}
+.dev-toggle{position:fixed;bottom:1rem;right:1rem;z-index:60;background:var(--acc);color:#fff;border:none;border-radius:50%;width:2.2rem;height:2.2rem;font-size:1.1rem;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.2)}
 .dev-panel{position:fixed;bottom:1rem;right:1rem;z-index:61;background:#fff;border:1px solid var(--rule);border-radius:8px;padding:.8rem;width:230px;box-shadow:0 4px 16px rgba(0,0,0,.18);font-size:.82rem;display:none}
 .dev-panel.open{display:block}
 .dev-panel label{display:block;margin-bottom:.45rem}
@@ -119,7 +119,7 @@ li::marker{color:var(--hot)}
 <option value="Georgia,'Times New Roman',serif">Georgia</option>
 </select></label>
 <label>Size <input type="range" id="sizeSlider" min="9" max="12" step="0.1" value="9.8"></label>
-<label>Leading <input type="range" id="lhSlider" min="1.15" max="1.6" step="0.01" value="1.49"></label>
+<label>Leading <input type="range" id="lhSlider" min="1.15" max="1.6" step="0.01" value="1.40"></label>
 <label><input type="checkbox" id="guidesToggle" checked> Page-break guides</label>
 <div class="dev-stats" id="devStats"></div>
 <textarea class="dev-snippet" id="devSnippet" rows="2" readonly></textarea>
@@ -138,7 +138,7 @@ li::marker{color:var(--hot)}
     upd(); snippet();
   }
   function pages(){
-    var ch=(document.body.scrollHeight/PX - 2*PAD_IN)*0.93;
+    var ch=(document.body.scrollHeight/PX - 2*PAD_IN);
     var n=Math.max(1,Math.ceil(ch/PRINT_IN));
     var free=(PRINT_IN-(ch-PRINT_IN*(n-1))).toFixed(2);
     return {n:n,ch:ch.toFixed(2),free:free};
