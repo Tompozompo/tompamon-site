@@ -26,6 +26,7 @@ li::marker{color:var(--hot)}
 .meta b{color:var(--ink)}
 .subhead{font-size:8.6pt;text-transform:uppercase;letter-spacing:0.06em;color:var(--muted);margin:6pt 0 1pt}
 .coop p{margin:0}
+.coop:last-of-type{margin-bottom:-1pt}
 .coop .row b{font-size:9.8pt}
 .skills p{margin-bottom:1.5pt}
 .print-btn{position:fixed;top:1rem;right:1rem;background:var(--acc);color:#fff;border:none;border-radius:6px;padding:.5rem .9rem;font:inherit;font-weight:600;font-size:.9rem;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.15)}
@@ -33,7 +34,7 @@ li::marker{color:var(--hot)}
 @media print{.print-btn{display:none}body{padding:0;max-width:none}}
 @media print{.dev-toggle,.dev-panel,.page-guides{display:none!important}}
 
-.dev-toggle{position:fixed;bottom:1rem;right:1rem;z-index:60;background:var(--acc);color:#fff;border:none;border-radius:50%;width:2.2rem;height:2.2rem;font-size:1.1rem;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.2)}
+.dev-toggle{position:fixed;bottom:1rem;right:1rem;z-index:60;background:var(--acc);color:#fff;border:none;border-radius:50%;width:2.2rem;height:2.2rem;font-size:1.1rem;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.2)}
 .dev-panel{position:fixed;bottom:1rem;right:1rem;z-index:61;background:#fff;border:1px solid var(--rule);border-radius:8px;padding:.8rem;width:230px;box-shadow:0 4px 16px rgba(0,0,0,.18);font-size:.82rem;display:none}
 .dev-panel.open{display:block}
 .dev-panel label{display:block;margin-bottom:.45rem}
