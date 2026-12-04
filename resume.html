@@ -52,7 +52,7 @@ li::marker{color:var(--hot)}
 <header>
 <h1>Thomas Amon</h1>
 <div class="contact">Santa Barbara, CA | <a href="mailto:me@tompamon.com">me@tompamon.com</a> | <a href="https://github.com/tompozompo">github.com/tompozompo</a> | <a href="https://www.linkedin.com/in/thomasamon/">linkedin.com/in/thomasamon</a></div>
-<p class="sum">Backend platform engineer focused on AI tooling. Six years at Yelp on experimentation systems and LLM agent infrastructure.</p>
+<p class="sum">Backend platform engineer focused on AI tooling. Six years at Yelp on experimentation and LLM agent infrastructure.</p>
 </header>
 
 <h2>Work Experience</h2>
@@ -61,7 +61,7 @@ li::marker{color:var(--hot)}
 <div class="meta">Analytics Infrastructure. Promoted to <b>senior-equivalent IC3</b> in 2023.</div>
 <ul>
 <li>Built experimentation SDKs (Python, Java, Kotlin) for A/B test assignment and logging; led the new Kotlin allocation backend that replaced the legacy Rust one as the company-wide standard.</li>
-<li>Maintained the distributed context libraries carrying experiment and session state across roughly a hundred internal services; owned new features, notably per-user experiment overrides for internal dogfooding, external user testing, and manual A/B allocation.</li>
+<li>Maintained distributed context libraries carrying experiment and session state across roughly a hundred services; owned new features, notably per-user experiment overrides for dogfooding, external user testing, and manual A/B allocation.</li>
 <li>Built internal MCP servers exposing internal systems and SDKs to LLM agents, plus RAG-backed internal knowledge bases and LLM skills drafting and reviewing tracking plans on the company-wide event platform.</li>
 <li>Optimized experiment parameter lookup, the system's hottest read path, adding geo-based allocation with background config reload, serving fresh settings without restarts.</li>
 <li>Built self-serve dashboards with LLM agents assisting the build, letting the team's stakeholders answer their own questions and replacing a third-party analytics product.</li>
@@ -94,7 +94,7 @@ li::marker{color:var(--hot)}
 </div>
 
 <h2>Projects</h2>
-<p><b>AI Agent Orchestration</b>: a working PM loop that plans, delegates to LLM subagents over bash and MCP tooling (Ollama), and resumes after crashes by inspecting leftover state; includes GitHub-bot automation, LLM evals, and end-to-end Cloudflare deploys of this site.</p>
+<p><b>AI Agent Orchestration</b>: a working PM loop that plans, delegates to LLM subagents over bash and MCP (Ollama), and resumes after crashes by inspecting leftover state; includes GitHub-bot automation, LLM evals, and end-to-end Cloudflare deploys.</p>
 
 <h2>Technical Skills</h2>
 <div class="skills">
