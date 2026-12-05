@@ -2,10 +2,10 @@
 <div class="row"><b>Software Engineer (IC3) · Yelp</b><span class="loc">Remote · 2020 – 2026</span></div>
 <div class="meta">Analytics Infrastructure (team of 6–10). Promoted to <b>senior-equivalent IC3</b> in 2023.</div>
 <ul>
-<li><i class="k">Experimentation:</i> built the A/B SDKs (Python, Java, Kotlin) for test assignment and logging, 100% adopted company-wide; led the Kotlin allocation backend that replaced the legacy Rust service.</li>
+<li><i class="k">Experimentation:</i> built and maintained the A/B testing SDKs (Python, Java, Kotlin) for test assignment and logging, 100% adopted company-wide; led the Kotlin allocation backend that replaced the legacy Rust service.</li>
 <li><i class="k">Distributed systems:</i> maintained context libraries carrying experiment and session state across roughly a hundred services; moved assignment into the routing service, the head of the chain, guaranteeing state downstream.</li>
 <li><i class="k">AI tooling:</i> exposed internal systems and SDKs as MCP tools for LLM agents; added RAG knowledge bases and LLM skills for the event platform; dozens of teams adopt them in production: 80+ events, 20+ plans, millions of users.</li>
-<li><i class="k">Event analytics:</i> created a prompt-first tracking system for funnels and user paths (where users start and end in the app), with an LLM code auditor linking overlapping events, plus self-serve Streamlit apps.</li>
+<li><i class="k">Event analytics:</i> created a prompt-first tracking system for funnels and user paths (where users start and end in the app), with an LLM code auditor linking overlapping events, plus self-serve Streamlit apps for analysts.</li>
 <li><i class="k">Optimization:</i> optimized parameter lookup (all experiment traffic, tens of thousands of QPS); cut worst-case refresh latency from seconds to 200ms via backgrounded reloads; added geo allocation and per-user allowlists.</li>
 <li><i class="k">Security:</i> closed unauthenticated internal endpoints and enforced log retention; scoped agent tooling to least-privilege per-tool access, with on-behalf-of identity and audit logging.</li>
 <li><i class="k">Ops:</i> six years of on-call (~monthly rotation) across two production platforms, supporting dozens of teams.</li>
