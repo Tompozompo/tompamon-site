@@ -9,6 +9,7 @@
 <li>Optimized experiment parameter lookup, the busiest read path; added geo-based allocation and per-user experiment allowlists; backgrounded config reloads, cutting worst-case refresh latency from seconds to 200ms.</li>
 <li>Led repo and packaging migrations across dozens of teams; set retention limits on experiment logs.</li>
 <li>Carried six years of on-call across two production platforms, from alert to resolution.</li>
+<li>Wrote and led the tech specs and design docs behind much of the above; mentored a fellow engineer on the team.</li>
 </ul>
 </div>
 
