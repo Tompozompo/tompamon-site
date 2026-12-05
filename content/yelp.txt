@@ -1,5 +1,5 @@
 <div class="job">
-<div class="row"><b>Software Engineer (IC3) · Yelp</b><span class="loc">Remote · Nov 2020 – Nov 2026</span></div>
+<div class="row"><b>Software Engineer (IC3) · Yelp</b><span class="loc">Remote · 2020 – 2026</span></div>
 <div class="meta">Analytics Infrastructure. Promoted to <b>senior-equivalent IC3</b> in 2023.</div>
 <ul>
 <li>Built experimentation SDKs (Python, Java, Kotlin) for A/B test assignment and logging; led the new Kotlin allocation backend that replaced the legacy Rust one as the company-wide standard, adopted by dozens of teams.</li>
