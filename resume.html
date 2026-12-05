@@ -62,10 +62,10 @@ li .k{color:var(--muted);font-style:italic}
 <div class="meta">Analytics Infrastructure. Promoted to <b>senior-equivalent IC3</b> in 2023.</div>
 <ul>
 <li><i class="k">Experimentation:</i> built the A/B SDKs (Python, Java, Kotlin) for test assignment and logging, 100% adopted company-wide; led the Kotlin allocation backend that replaced the legacy Rust service.</li>
-<li><i class="k">Distributed state:</i> maintained context libraries carrying experiment and session state across roughly a hundred services; moved assignment into the routing service, the head of the chain, guaranteeing state downstream.</li>
+<li><i class="k">Distributed systems:</i> maintained context libraries carrying experiment and session state across roughly a hundred services; moved assignment into the routing service, the head of the chain, guaranteeing state downstream.</li>
 <li><i class="k">AI tooling:</i> exposed internal systems and SDKs as MCP tools for LLM agents; added RAG knowledge bases and LLM skills for the event platform; dozens of teams adopt them in production: 80+ events, 20+ plans, millions of users.</li>
 <li><i class="k">Event analytics:</i> created a prompt-first tracking system for funnels and user paths, with an LLM code auditor linking overlapping events, plus tooling turning analytics boards into self-serve Streamlit apps.</li>
-<li><i class="k">Hot path:</i> optimized parameter lookup (all experiment traffic, tens of thousands of QPS); cut worst-case refresh latency from seconds to 200ms via backgrounded reloads; added geo allocation and per-user allowlists.</li>
+<li><i class="k">Optimization:</i> optimized parameter lookup (all experiment traffic, tens of thousands of QPS); cut worst-case refresh latency from seconds to 200ms via backgrounded reloads; added geo allocation and per-user allowlists.</li>
 <li><i class="k">Security:</i> closed unauthenticated internal endpoints, enforced log retention on experiment logs, and set auth and scope boundaries for agent tooling.</li>
 <li><i class="k">Ops:</i> six years of on-call (~monthly rotation) across two production platforms, supporting dozens of teams.</li>
 <li><i class="k">Leadership:</i> wrote and led tech specs and design docs behind much of the above; drove packaging migrations across dozens of teams; mentored a fellow engineer.</li>
