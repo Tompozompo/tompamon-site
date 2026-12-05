@@ -4,7 +4,7 @@
 <ul>
 <li>Developed experimentation SDKs (Python, Java, Kotlin) for A/B test assignment and logging; led the new Kotlin allocation backend that replaced the legacy Rust one as the company-wide standard, adopted by dozens of teams.</li>
 <li>Maintained distributed context libraries carrying experiment and session state across roughly a hundred services; redesigned assignment to run in the routing service, the head of the service chain, guaranteeing state downstream.</li>
-<li>Exposed internal systems and SDKs as MCP-server tools for LLM agents; added RAG-backed internal knowledge bases and LLM skills drafting and reviewing tracking plans on the company-wide event platform end to end.</li>
+<li>Exposed internal systems and SDKs as MCP-server tools for LLM agents; added RAG-backed internal knowledge bases and LLM skills for drafting and reviewing tracking plans across the company-wide event platform.</li>
 <li>Created a prompt-first event tracking system for funnels and user paths, with an LLM code auditor linking overlapping events across teams, plus LLM generation tooling that turned analytics boards into self-serve Streamlit apps.</li>
 <li>Optimized experiment parameter lookup, the busiest read path; added geo-based allocation and per-user experiment allowlists; backgrounded config reloads, cutting worst-case refresh latency from seconds to 200ms.</li>
 <li>Led repo and packaging migrations across dozens of teams; set retention limits on experiment logs.</li>
