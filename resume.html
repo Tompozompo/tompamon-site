@@ -1,1 +1,188 @@
-}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thomas Amon - Resume</title>
+<style>
+@page{size:letter;margin:0.55in}
+:root{--ink:#1f2b1e;--muted:#5a6158;--rule:#ccd8c8;--acc:#1f7a3d;--hot:#c0392b}
+*{box-sizing:border-box;margin:0}
+body{background:#fff;color:var(--ink);font-family:Tahoma,Geneva,sans-serif;font-size:9.8pt;line-height:1.45;max-width:8.5in;margin:0 auto;padding:0.55in}
+header{text-align:center;margin-bottom:4pt}
+h1{font-size:19pt;letter-spacing:-0.02em;line-height:1.1}
+.contact{color:var(--muted);font-size:8.6pt;margin-top:2pt}
+.contact a{color:var(--muted);text-decoration:none}
+p.sum{text-align:center;color:var(--ink);margin-top:4pt}
+h2{font-size:8.6pt;text-transform:uppercase;letter-spacing:0.09em;color:var(--acc);border-bottom:1px solid var(--rule);padding-bottom:1.5pt;margin:7pt 0 3pt}
+ul{padding-left:11pt;margin:1pt 0}
+li{margin-bottom:1.6pt}
+li::marker{color:var(--hot)}
+.job{margin-top:6pt}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:8pt}
+.row b{font-size:10.4pt}
+.loc{color:var(--muted);font-size:8.6pt;white-space:nowrap}
+.meta{color:var(--muted);font-size:8.6pt;margin-bottom:2pt}
+.meta b{color:var(--ink)}
+.subhead{font-size:8.6pt;text-transform:uppercase;letter-spacing:0.06em;color:var(--muted);margin:6pt 0 1pt}
+.coop p{margin:0}
+.coop:last-of-type{margin-bottom:-1pt}
+.coop .row b{font-size:9.8pt}
+.skills p{margin-bottom:1.5pt}
+.print-btn{position:fixed;top:1rem;right:1rem;background:var(--acc);color:#fff;border:none;border-radius:6px;padding:.5rem .9rem;font:inherit;font-weight:600;font-size:.9rem;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.15)}
+.print-btn:hover{background:var(--hot)}
+@media print{.print-btn{display:none}body{padding:0;max-width:none}}
+@media print{.dev-toggle,.dev-panel,.page-guides{display:none!important}}
+
+.dev-toggle{position:fixed;bottom:1rem;right:1rem;z-index:60;background:var(--acc);color:#fff;border:none;border-radius:50%;width:2.2rem;height:2.2rem;font-size:1.1rem;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.2)}
+.dev-panel{position:fixed;bottom:1rem;right:1rem;z-index:61;background:#fff;border:1px solid var(--rule);border-radius:8px;padding:.8rem;width:230px;box-shadow:0 4px 16px rgba(0,0,0,.18);font-size:.82rem;display:none}
+.dev-panel.open{display:block}
+.dev-panel label{display:block;margin-bottom:.45rem}
+.dev-panel select,.dev-panel input[type=range]{width:100%}
+.dev-stats{margin-top:.5rem;padding-top:.4rem;border-top:1px solid var(--rule);color:var(--muted);line-height:1.5}
+.dev-snippet{margin-top:.4rem;width:100%;font-family:monospace;font-size:.68rem;padding:.3rem;border:1px solid var(--rule);border-radius:4px;background:#f7faf7}
+.page-guides{position:absolute;top:0;left:0;right:0;pointer-events:none;z-index:50}
+.page-break-line{position:absolute;left:0;right:0;border-top:2px dashed rgba(192,57,43,.55)}
+.page-break-line span{position:absolute;right:0;top:-1.1rem;font-size:.65rem;color:#c0392b;background:#fff;padding:0 .3rem}
+
+</style>
+</head>
+<body>
+<button class="print-btn" onclick="window.print()">Print / Save as PDF</button>
+<header>
+<h1>Thomas Amon</h1>
+<div class="contact">Santa Barbara, CA | <a href="mailto:me@tompamon.com">me@tompamon.com</a> | <a href="https://github.com/tompozompo">github.com/tompozompo</a> | <a href="https://www.linkedin.com/in/thomasamon/">linkedin.com/in/thomasamon</a></div>
+<p class="sum">Backend platform engineer focused on AI tooling. Six years at Yelp on experimentation and LLM agent infrastructure.</p>
+</header>
+
+<h2>Work Experience</h2>
+<div class="job">
+<div class="row"><b>Software Engineer (IC3) · Yelp</b><span class="loc">Remote · Nov 2020 – Nov 2026</span></div>
+<div class="meta">Analytics Infrastructure. Promoted to <b>senior-equivalent IC3</b> in 2023.</div>
+<ul>
+<li>Built experimentation SDKs (Python, Java, Kotlin) for A/B test assignment and logging; led the new Kotlin allocation backend that replaced the legacy Rust one as the company-wide standard, adopted by dozens of teams.</li>
+<li>Maintained distributed context libraries carrying experiment and session state across roughly a hundred services; owned new features, notably per-user experiment overrides for dogfooding, external user testing, and manual A/B allocation.</li>
+<li>Built internal MCP servers exposing internal systems and SDKs as tools for LLM agents, plus RAG-backed internal knowledge bases and LLM skills drafting and reviewing tracking plans on the company-wide event platform.</li>
+<li>Built a prompt-first event tracking system for funnels and user paths, with an LLM code auditor linking overlapping events across teams, plus LLM generation tooling that turned analytics boards into self-serve Streamlit apps.</li>
+<li>Tuned experiment parameter lookup, the busiest read path; added geo-based allocation as an independent feature; backgrounded config reloads, cutting worst-case refresh latency from seconds to about 200ms.</li>
+<li>Led repo and packaging migrations, closed unauthenticated internal endpoints, enforced data retention policies on experiment logs, and carried six years of on-call across two production platforms, from alert to resolution.</li>
+</ul>
+</div>
+
+<div class="job">
+<div class="row"><b>Software Engineer · Meritas Technology</b><span class="loc">Remote · Apr 2019 – Nov 2020</span></div>
+<div class="meta">Early-stage fintech startup; gamified equity-market simulation.</div>
+<ul>
+<li>Designed and built the platform's entire REST API in C# as sole backend engineer alongside the CTO, defining the data model and every backend contract end to end for a gamified equity-trading product.</li>
+<li>Shipped releases solo from commit to production, covering deployment, monitoring, incident response, and iterative feature delivery driven by live user activity.</li>
+</ul>
+</div>
+
+<p class="subhead">Early Experience (co-ops)</p>
+<div class="coop">
+<div class="row"><b>Analytical Graphics, Inc.</b><span class="loc">Exton, PA · 2015 – 2016</span></div>
+<p>Software Developer. Maintained backend APIs serving drone-derived geographic data for the company's mapping products.</p>
+</div>
+<div class="coop">
+<div class="row"><b>Bentley Systems</b><span class="loc">Philadelphia, PA · 2014 – 2015</span></div>
+<p>Software Engineer. Built a WPF IntelliSense-like control for a rich text editor used across Bentley's products.</p>
+</div>
+<div class="coop">
+<div class="row"><b>Susquehanna International Group</b><span class="loc">Bala Cynwyd, PA · 2013 – 2014</span></div>
+<p>Software Engineer. Wrote Python test harnesses wrapping the firm's C tools for remote desktop diagnostics software.</p>
+</div>
+</div>
+
+<h2>Projects</h2>
+<p><b>AI Agent Orchestration</b>: a working PM loop that plans, delegates to LLM subagents over bash and MCP (Ollama), and resumes after crashes by inspecting leftover state; includes LLM evals and Cloudflare deploys of tompamon.com.</p>
+<p><b>RSVP Reader</b>: rapid serial visual presentation tool streaming LLM responses word by word, synced with audio narration.</p>
+
+<h2>Technical Skills</h2>
+<div class="skills">
+<p><b>Languages:</b> Python, Kotlin, Java, Rust, C#, C/C++, SQL, Bash</p>
+<p><b>Infrastructure:</b> Kubernetes, Terraform, Jenkins (CI/CD), Linux, Git, Docker</p>
+<p><b>Data &amp; Tools:</b> Splunk, AWS (Athena, Redshift), Kafka, PostgreSQL, Streamlit, pytest, JUnit</p>
+<p><b>Focus:</b> Agent infrastructure, MCP servers, evals for AI systems, A/B experimentation, event analytics</p>
+</div>
+
+<h2>Education</h2>
+<p><b>M.S. Computer &amp; Information Sciences</b> · University of Pennsylvania · GPA 3.94</p>
+<p><b>B.S., Computer Science, Math Minor</b> · Drexel University · GPA 3.98</p>
+<button class="dev-toggle" id="devToggle" title="Style controls">&#9881;</button>
+<div class="dev-panel" id="devPanel">
+<label>Font <select id="fontSel">
+<option value="Verdana,Geneva,Tahoma,sans-serif">Verdana</option>
+<option value="Tahoma,Geneva,sans-serif">Tahoma (current)</option>
+<option value="'Trebuchet MS',Geneva,sans-serif">Trebuchet MS</option>
+<option value="'Lucida Grande',Geneva,sans-serif">Lucida Grande</option>
+<option value="Calibri,Carlito,'Segoe UI',sans-serif">Calibri</option>
+<option value="'Helvetica Neue',Arial,sans-serif">Helvetica</option>
+<option value="Georgia,'Times New Roman',serif">Georgia</option>
+</select></label>
+<label>Size <input type="range" id="sizeSlider" min="9" max="12" step="0.1" value="9.8"></label>
+<label>Leading <input type="range" id="lhSlider" min="1.15" max="1.6" step="0.01" value="1.45"></label>
+<label><input type="checkbox" id="guidesToggle" checked> Page-break guides</label>
+<div class="dev-stats" id="devStats"></div>
+<textarea class="dev-snippet" id="devSnippet" rows="2" readonly></textarea>
+</div>
+<div class="page-guides" id="pageGuides"></div>
+<script>
+(function(){
+  var t=document.getElementById('devToggle'),p=document.getElementById('devPanel');
+  t.addEventListener('click',function(){
+    p.classList.toggle('open');
+    if(p.classList.contains('open')){
+      var cs=getComputedStyle(document.body);
+      var fam=cs.fontFamily.replace(/, /g,',').split(',')[0].replace(/'/g,'');
+      [...fs.options].forEach(function(o){ if(o.value.split(',')[0].replace(/'/g,'')===fam) fs.selectedIndex=o.index; });
+      sz.value=Math.round(parseFloat(cs.fontSize)*0.75*10)/10;
+      lh.value=Math.round(parseFloat(cs.lineHeight)/parseFloat(cs.fontSize)*100)/100;
+      snippet();
+    }
+    upd();
+  });
+  var fs=document.getElementById('fontSel'),sz=document.getElementById('sizeSlider'),lh=document.getElementById('lhSlider');
+  var PRINT_IN=9.9, PAD_IN=0.55, PX=96;
+  function apply(){
+    document.body.style.fontFamily=fs.value;
+    document.body.style.fontSize=sz.value+'pt';
+    document.body.style.lineHeight=lh.value;
+    upd(); snippet();
+  }
+  function pages(){
+    var ch=(document.body.scrollHeight/PX - 2*PAD_IN);
+    var n=Math.max(1,Math.ceil(ch/PRINT_IN));
+    var free=(PRINT_IN-(ch-PRINT_IN*(n-1))).toFixed(2);
+    return {n:n,ch:ch.toFixed(2),free:free};
+  }
+  function upd(){
+    var s=pages();
+    document.getElementById('devStats').innerHTML='Content: '+s.ch+'in<br>Pages: '+s.n+(s.n>1?' (OVER)':'')+'<br>Free on last page: '+s.free+'in';
+    drawGuides();
+  }
+  function drawGuides(){
+    var g=document.getElementById('pageGuides');
+    g.innerHTML='';
+    if(!document.getElementById('guidesToggle').checked)return;
+    var n=pages().n;
+    for(var i=1;i<=n+1;i++){
+      var y=(PAD_IN+PRINT_IN*i);
+      if(y*PX>document.body.scrollHeight+40)break;
+      var d=document.createElement('div');
+      d.className='page-break-line';
+      d.style.top=y+'in';
+      d.innerHTML='<span>page '+i+' break</span>';
+      g.appendChild(d);
+    }
+  }
+  function snippet(){
+    document.getElementById('devSnippet').value="font-family:"+fs.value+"\nfont-size:"+sz.value+"pt / line-height:"+lh.value;
+  }
+  fs.addEventListener('change',apply);sz.addEventListener('input',apply);lh.addEventListener('input',apply);
+  document.getElementById('guidesToggle').addEventListener('change',drawGuides);
+  document.body.style.position='relative';
+  snippet();
+})();
+</script>
+</body>
+</html>
