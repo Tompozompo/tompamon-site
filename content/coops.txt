@@ -12,3 +12,4 @@
 <p>Software Engineer. Wrote Python test harnesses wrapping the firm's C tools for remote desktop diagnostics software.</p>
 </div>
 </div>
+
