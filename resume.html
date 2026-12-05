@@ -63,7 +63,7 @@ li::marker{color:var(--hot)}
 <li>Built experimentation SDKs (Python, Java, Kotlin) for A/B test assignment and logging; led the new Kotlin allocation backend that replaced the legacy Rust one as the company-wide standard, adopted by dozens of teams.</li>
 <li>Maintained distributed context libraries carrying experiment and session state across roughly a hundred services; owned new features, notably per-user experiment overrides for dogfooding, external user testing, and manual A/B allocation.</li>
 <li>Built internal MCP servers exposing internal systems and SDKs as tools for LLM agents, plus RAG-backed internal knowledge bases and LLM skills drafting and reviewing tracking plans on the company-wide event platform.</li>
-<li>Replaced Mixpanel with in-house Streamlit dashboards, using LLM agents to help stakeholders duplicate their boards as self-serve apps without engineering support.</li>
+<li>Retired a third-party product-analytics tool in favor of in-house Streamlit dashboards, with LLM agents helping stakeholders rebuild their existing boards as self-serve apps, no engineering support needed.</li>
 <li>Tuned experiment parameter lookup, the busiest read path; added geo-based allocation as an independent feature; backgrounded config reloads, cutting worst-case refresh latency from seconds to about 200ms.</li>
 <li>Led repo and packaging migrations, closed unauthenticated internal endpoints, enforced data retention policies on experiment logs, and carried six years of on-call across two production platforms, from alert to resolution.</li>
 </ul>
