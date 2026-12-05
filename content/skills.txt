@@ -1,0 +1,7 @@
+<h2>Technical Skills</h2>
+<div class="skills">
+<p><b>Languages:</b> Python, Kotlin, Java, Rust, C#, C/C++, SQL, Bash</p>
+<p><b>Infrastructure:</b> Kubernetes, Terraform, Jenkins (CI/CD), Linux, Git, Docker</p>
+<p><b>Data &amp; Tools:</b> Splunk, AWS (Athena, Redshift), Kafka, PostgreSQL, Streamlit, pytest, JUnit</p>
+<p><b>Focus:</b> Agent infrastructure, MCP servers, evals for AI systems, A/B experimentation, event analytics</p>
+</div>
