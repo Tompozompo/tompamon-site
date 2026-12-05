@@ -1,0 +1,14 @@
+<p class="subhead">Early Experience (co-ops)</p>
+<div class="coop">
+<div class="row"><b>Analytical Graphics, Inc.</b><span class="loc">Exton, PA · 2015 – 2016</span></div>
+<p>Software Developer. Maintained backend APIs serving drone-derived geographic data for the company's mapping products.</p>
+</div>
+<div class="coop">
+<div class="row"><b>Bentley Systems</b><span class="loc">Philadelphia, PA · 2014 – 2015</span></div>
+<p>Software Engineer. Built a WPF IntelliSense-like control for a rich text editor used across Bentley's products.</p>
+</div>
+<div class="coop">
+<div class="row"><b>Susquehanna International Group</b><span class="loc">Bala Cynwyd, PA · 2013 – 2014</span></div>
+<p>Software Engineer. Wrote Python test harnesses wrapping the firm's C tools for remote desktop diagnostics software.</p>
+</div>
+</div>
