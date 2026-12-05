@@ -1,5 +1,5 @@
 <header>
 <h1>Thomas Amon</h1>
 <div class="contact">Santa Barbara, CA | <a href="mailto:me@tompamon.com">me@tompamon.com</a> | <a href="https://github.com/tompozompo">github.com/tompozompo</a> | <a href="https://www.linkedin.com/in/thomasamon/">linkedin.com/in/thomasamon</a></div>
-<p class="sum">Backend platform engineer. Six years at Yelp on experimentation, logging, and distributed context.<br>Recent focus: LLM agent infrastructure (MCP servers, agent tooling, evals).</p>
+<p class="sum">Backend platform engineer. Six years at Yelp on experimentation, logging, and distributed context.<br>Recent focus: LLMs drafting and reviewing tracking plans, generating dashboards, running agents locally.</p>
 </header>
