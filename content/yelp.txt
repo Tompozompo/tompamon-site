@@ -10,3 +10,4 @@
 <li>Led repo and packaging migrations, closed unauthenticated internal endpoints, enforced data retention policies on experiment logs, and carried six years of on-call across two production platforms, from alert to resolution.</li>
 </ul>
 </div>
+
