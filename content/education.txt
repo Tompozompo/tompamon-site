@@ -1,0 +1,3 @@
+<h2>Education</h2>
+<p><b>M.S. Computer &amp; Information Sciences</b> · University of Pennsylvania · GPA 3.94</p>
+<p><b>B.S., Computer Science, Math Minor</b> · Drexel University · GPA 3.98</p>
