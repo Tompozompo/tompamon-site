@@ -7,7 +7,7 @@
 <li>Built internal MCP servers exposing internal systems and SDKs as tools for LLM agents, plus RAG-backed internal knowledge bases and LLM skills drafting and reviewing tracking plans on the company-wide event platform.</li>
 <li>Built a prompt-first event tracking system for funnels and user paths, with an LLM code auditor linking overlapping events across teams, plus LLM generation tooling that turned analytics boards into self-serve Streamlit apps.</li>
 <li>Tuned experiment parameter lookup, the busiest read path; added geo-based allocation as an independent feature; backgrounded config reloads, cutting worst-case refresh latency from seconds to about 200ms.</li>
-<li>Led repo and packaging migrations across teams; closed unauthenticated internal endpoints and enforced data retention policies on experiment logs.</li>
+<li>Led repo and packaging migrations across dozens of teams; set retention limits on experiment logs.</li>
 <li>Carried six years of on-call across two production platforms, from alert to resolution.</li>
 </ul>
 </div>
