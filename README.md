@@ -13,3 +13,22 @@ Static HTML/CSS, no build step, no framework. Deployed to Cloudflare Pages.
   The PDF is a build artifact, not committed. Deployments push it live alongside the HTML.
 
 Edit, regenerate, deploy.
+
+## Resume content workflow
+
+Resume text lives in plain files under `content/` (one per section: `header`,
+`yelp`, `meritas`, `coops`, `projects`, `skills`, `education`). Edit those with
+vim — one bullet per line, HTML inline. `resume.html` is generated.
+
+```
+vim content/yelp.txt              # edit text
+node tools/build.js               # rebuild resume.html from content/
+node tools/measure.js resume      # must fit: <= 9.9in printable, 1 page
+node tools/genpdf.js resume       # regenerate PDF
+npx wrangler pages deploy . --project-name portfolio --branch main
+```
+
+`node tools/build.js --check` verifies `resume.html` is not stale vs
+`content/` (exits 1 if a hand-edit to `resume.html` drifted). Layout, styling,
+and the dev panel live in `tools/template.json` and `tools/build.js`; content
+files are the source of truth.
