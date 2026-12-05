@@ -5,3 +5,4 @@
 <p><b>Data &amp; Tools:</b> Splunk, AWS (Athena, Redshift), Kafka, PostgreSQL, Streamlit, pytest, JUnit</p>
 <p><b>Focus:</b> Agent infrastructure, MCP servers, evals for AI systems, A/B experimentation, event analytics</p>
 </div>
+
