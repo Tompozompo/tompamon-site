@@ -24,7 +24,7 @@ li::marker{color:var(--hot)}
 .loc{color:var(--muted);font-size:8.6pt;white-space:nowrap}
 .meta{color:var(--muted);font-size:8.6pt;margin-bottom:2pt}
 .meta b{color:var(--ink)}
-.subhead{font-size:8.6pt;text-transform:uppercase;letter-spacing:0.06em;color:var(--muted);margin:6pt 0 1pt}
+.subhead{font-size:8.6pt;text-transform:uppercase;letter-spacing:0.06em;color:var(--muted);margin:6pt 0 4pt}
 .coop p{margin:0}
 .coop:last-of-type{margin-bottom:-1pt}
 .coop .row b{font-size:9.8pt}
@@ -52,7 +52,7 @@ li::marker{color:var(--hot)}
 <header>
 <h1>Thomas Amon</h1>
 <div class="contact">Santa Barbara, CA | <a href="mailto:me@tompamon.com">me@tompamon.com</a> | <a href="https://github.com/tompozompo">github.com/tompozompo</a> | <a href="https://www.linkedin.com/in/thomasamon/">linkedin.com/in/thomasamon</a></div>
-<p class="sum">Platform engineer. Six years at Yelp on experimentation, logging, distributed context, and LLM agents.</p>
+<p class="sum">Backend platform engineer. Six years at Yelp on distributed systems, experimentation, logging, and LLM agents.</p>
 </header>
 
 <h2>Work Experience</h2>
@@ -62,7 +62,7 @@ li::marker{color:var(--hot)}
 <ul>
 <li>Developed experimentation SDKs (Python, Java, Kotlin) for A/B test assignment and logging; led the new Kotlin allocation backend that replaced the legacy Rust one as the company-wide standard, adopted by dozens of teams.</li>
 <li>Maintained distributed context libraries carrying experiment and session state across roughly a hundred services; redesigned assignment to run in the routing service, the head of the service chain, guaranteeing state downstream.</li>
-<li>Exposed internal systems and SDKs as MCP-server tools for LLM agents; added RAG-backed internal knowledge bases and LLM skills drafting and reviewing tracking plans on the company-wide event platform end to end.</li>
+<li>Exposed internal systems and SDKs as MCP-server tools for LLM agents; added RAG-backed internal knowledge bases and LLM skills for drafting and reviewing tracking plans across the company-wide event platform.</li>
 <li>Created a prompt-first event tracking system for funnels and user paths, with an LLM code auditor linking overlapping events across teams, plus LLM generation tooling that turned analytics boards into self-serve Streamlit apps.</li>
 <li>Optimized experiment parameter lookup, the busiest read path; added geo-based allocation and per-user experiment allowlists; backgrounded config reloads, cutting worst-case refresh latency from seconds to 200ms.</li>
 <li>Led repo and packaging migrations across dozens of teams; set retention limits on experiment logs.</li>
