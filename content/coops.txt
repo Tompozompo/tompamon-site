@@ -1,4 +1,4 @@
 <p class="subhead">Early Experience (co-ops)</p>
-<p>Analytical Graphics, Inc. (2015 – 2016): backend APIs for drone-derived geographic mapping data.<br>Bentley Systems (2014 – 2015): WPF IntelliSense-like control for a rich text editor.<br>Susquehanna International Group (2013 – 2014): Python test harnesses wrapping C diagnostics tools.</p>
+<p><b>Analytical Graphics, Inc.</b>, Software Developer (2015 – 2016): backend mapping-data APIs.<br><b>Bentley Systems</b>, Software Engineer (2014 – 2015): IntelliSense-like control for a rich text editor.<br><b>Susquehanna International Group</b>, Software Engineer (2013 – 2014): Python test harnesses wrapping C diagnostics tools.</p>
 </div>
 
