@@ -1,5 +1,5 @@
 <div class="job">
-<div class="row"><b>Software Engineer · Meritas Technology</b><span class="loc">Remote · Apr 2019 – Nov 2020</span></div>
+<div class="row"><b>Software Engineer · Meritas Technology</b><span class="loc">Remote · 2019 – 2020</span></div>
 <div class="meta">Early-stage fintech startup; gamified equity-market simulation.</div>
 <ul>
 <li>Designed and built the platform's entire REST API in C# as sole backend engineer alongside the CTO, defining the data model and every backend contract end to end for a gamified equity-trading product.</li>
