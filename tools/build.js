@@ -25,12 +25,8 @@ const html = [
   tpl.post_style,
   readSection('header'),
   '\n\n<h2>Work Experience</h2>\n',
-  readSection('yelp'),
-  readSection('meritas'),
-  readSection('coops'),
-  readSection('projects'),
-  readSection('skills'),
-  readSection('education'),
+  ...['yelp', 'meritas', 'coops', 'projects', 'skills'].map(r => readSection(r).replace(/\s*$/, '') + '\n\n'),
+  readSection('education').replace(/\s*$/, '') + '\n',
   tpl.tail,
 ].join('');
 
