@@ -3,5 +3,5 @@
 <p><b>Languages:</b> Python, Kotlin, Java, Rust, C#, C/C++, SQL, Bash</p>
 <p><b>Infrastructure:</b> Kubernetes, Terraform, Jenkins (CI/CD), Linux, Git, Docker, AWS</p>
 <p><b>Data &amp; Tools:</b> Kafka, Athena, Redshift, Splunk, PostgreSQL, Streamlit</p>
-<p><b>Focus:</b> Agent infrastructure, MCP servers, evals for AI systems, A/B experimentation, event analytics</p>
+<p><b>Focus:</b> Distributed systems, security, agent infrastructure, MCP servers, evals for AI systems, A/B experimentation, event analytics</p>
 </div>
