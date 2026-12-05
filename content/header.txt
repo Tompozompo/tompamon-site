@@ -1,0 +1,5 @@
+<header>
+<h1>Thomas Amon</h1>
+<div class="contact">Santa Barbara, CA | <a href="mailto:me@tompamon.com">me@tompamon.com</a> | <a href="https://github.com/tompozompo">github.com/tompozompo</a> | <a href="https://www.linkedin.com/in/thomasamon/">linkedin.com/in/thomasamon</a></div>
+<p class="sum">Backend platform engineer focused on AI tooling. Six years at Yelp on experimentation and LLM agent infrastructure.</p>
+</header>
