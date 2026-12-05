@@ -62,9 +62,9 @@ li::marker{color:var(--hot)}
 <ul>
 <li>Built experimentation SDKs (Python, Java, Kotlin) for A/B test assignment and logging; led the new Kotlin allocation backend that replaced the legacy Rust one as the company-wide standard, adopted by dozens of teams.</li>
 <li>Maintained distributed context libraries carrying experiment and session state across roughly a hundred services; owned new features, notably per-user experiment overrides for dogfooding, external user testing, and manual A/B allocation.</li>
-<li>Built internal MCP servers exposing internal systems and SDKs to LLM agents, plus RAG-backed internal knowledge bases and LLM skills drafting and reviewing tracking plans on the company-wide event platform.</li>
+<li>Built internal MCP servers exposing internal systems and SDKs as tools for LLM agents, plus RAG-backed internal knowledge bases and LLM skills drafting and reviewing tracking plans on the company-wide event platform.</li>
 <li>Optimized experiment parameter lookup, the system's busiest read path, adding geo-based allocation with background config reload, serving fresh settings without restarts and cutting typical lookups from seconds to about 200ms.</li>
-<li>Built self-serve dashboards with LLM agents assisting the build, letting the team's stakeholders answer their own recurring questions and replacing a third-party analytics product.</li>
+<li>Built self-serve dashboards with LLM agents assisting the build, letting the team's stakeholders answer their own recurring questions without engineering support, replacing a third-party analytics product.</li>
 <li>Closed unauthenticated internal endpoints, enforced data retention policies on experiment logs, led repo and packaging migrations, and carried six years of on-call across two production platforms, from alert to resolution.</li>
 </ul>
 </div>
