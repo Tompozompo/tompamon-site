@@ -6,6 +6,7 @@ const base = process.argv[2] || 'resume';
 (async () => {
   const browser = await puppeteer.launch();
   const page = await browser.newPage();
+  await page.setViewport({ width: 711, height: 1200 });
   await page.goto(`file://${path.join(siteDir, base + '.html')}`, { waitUntil: 'networkidle0' });
   await page.emulateMediaType('print');
   const px = await page.evaluate(() => document.body.scrollHeight);
